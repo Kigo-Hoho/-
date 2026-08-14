@@ -88,21 +88,35 @@ describe("portfolio page", () => {
       "src",
       portfolioContent.projects[0].displayImage,
     );
-    screen.getAllByRole("img").forEach((image) => {
-      expect(image).toHaveAttribute("loading", "lazy");
-      expect(image).toHaveAttribute("decoding", "async");
-    });
+    screen
+      .getAllByRole("img")
+      .filter(image => !image.closest(".accordion-gallery"))
+      .forEach((image) => {
+        expect(image).toHaveAttribute("loading", "lazy");
+        expect(image).toHaveAttribute("decoding", "async");
+      });
   });
 
-  it("renders the requested project and capability collections", () => {
+  it("renders the projects as a non-navigating interactive gallery", () => {
     render(<App />);
 
-    const projectLinks = screen.getAllByRole("link", { name: /查看项目/ });
-    expect(projectLinks).toHaveLength(3);
-    projectLinks.forEach((link) => {
-      expect(link).toHaveAttribute("target", "_blank");
-      expect(link.getAttribute("href")).toMatch(/^\/assets\/project-.+\.png$/);
+    const gallery = screen.getByRole("list", { name: "绮鹃€夐」鐩氦浜掔敾寤?" });
+    const panels = within(gallery).getAllByRole("listitem");
+    expect(panels).toHaveLength(portfolioContent.projects.length);
+    expect(panels[1]).toHaveAttribute("aria-current", "true");
+    expect(within(gallery).queryByRole("link")).not.toBeInTheDocument();
+
+    portfolioContent.projects.forEach(project => {
+      expect(within(gallery).getByText(project.index)).toBeInTheDocument();
+      expect(within(gallery).getByText(project.title)).toBeInTheDocument();
+      expect(within(gallery).getByText(project.chineseTitle)).toBeInTheDocument();
+      expect(within(gallery).getByText(project.category)).toBeInTheDocument();
+      expect(within(gallery).getByAltText(project.alt)).toHaveAttribute(
+        "src",
+        project.displayImage,
+      );
     });
+
     expect(screen.getAllByRole("article", { name: /能力/ })).toHaveLength(4);
   });
 
