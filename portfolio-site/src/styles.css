@@ -866,11 +866,12 @@ a:focus-visible {
 
 @media (max-width: 520px) {
   .work__accordion {
-    min-height: 0;
+    height: clamp(540px, calc(100svh - 120px), 640px) !important;
+    min-height: 540px;
   }
 
   .work__accordion .ag-panel {
-    min-height: 160px;
+    min-height: 112px;
   }
 }
 

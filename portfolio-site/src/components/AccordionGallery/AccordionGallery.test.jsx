@@ -50,4 +50,18 @@ describe("AccordionGallery", () => {
       screen.getByRole("list", { name: "绮鹃€夐」鐩氦浜掔敾寤?" }),
     ).toBeEmptyDOMElement();
   });
+
+  it("moves focus so repeated arrow keys select every panel", () => {
+    render(<AccordionGallery items={items} defaultIndex={1} duration={0} />);
+    const panels = screen.getAllByRole("listitem");
+
+    panels[0].focus();
+    fireEvent.keyDown(document.activeElement, { key: "ArrowRight" });
+    expect(panels[1]).toHaveAttribute("aria-current", "true");
+    expect(document.activeElement).toBe(panels[1]);
+
+    fireEvent.keyDown(document.activeElement, { key: "ArrowRight" });
+    expect(panels[2]).toHaveAttribute("aria-current", "true");
+    expect(document.activeElement).toBe(panels[2]);
+  });
 });

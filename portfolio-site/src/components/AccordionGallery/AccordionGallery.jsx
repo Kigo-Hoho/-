@@ -152,10 +152,14 @@ const AccordionGallery = ({
     if (!count) return;
     if (event.key === "ArrowRight" || event.key === "ArrowDown") {
       event.preventDefault();
-      select((index + 1) % count);
+      const nextIndex = (index + 1) % count;
+      select(nextIndex);
+      panelRefs.current[nextIndex]?.focus();
     } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
       event.preventDefault();
-      select((index - 1 + count) % count);
+      const nextIndex = (index - 1 + count) % count;
+      select(nextIndex);
+      panelRefs.current[nextIndex]?.focus();
     }
   };
 

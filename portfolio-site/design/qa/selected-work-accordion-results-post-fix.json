@@ -1,0 +1,2319 @@
+{
+  "phase": "post-fix",
+  "capturedAt": "2026-08-14T03:26:12.670Z",
+  "browser": "Playwright Chromium",
+  "deviceScaleFactor": 1,
+  "desktopViewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mobileViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "referenceUrl": "https://www.reactbits.dev/components/accordion-gallery",
+  "localUrl": "http://127.0.0.1:5174/#work",
+  "referenceDesktop": {
+    "screenshot": "C:\\Users\\29201\\Documents\\ChatGPT\\个人作品集\\.worktrees\\selected-work-accordion\\portfolio-site\\design\\qa\\selected-work-accordion-reference-desktop.png",
+    "initial": {
+      "rect": {
+        "x": 289,
+        "y": 270,
+        "width": 762,
+        "height": 460,
+        "top": 270,
+        "right": 1051,
+        "bottom": 730,
+        "left": 289
+      },
+      "flexDirection": "row",
+      "height": "460px",
+      "panels": [
+        {
+          "label": "Canyon",
+          "current": null,
+          "rect": {
+            "x": 287.77557373046875,
+            "y": 269.0052490234375,
+            "width": 88.70745849609375,
+            "height": 461.989501953125,
+            "top": 269.0052490234375,
+            "right": 376.4830322265625,
+            "bottom": 730.9947509765625,
+            "left": 287.77557373046875
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(20.6117px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -208.404, -230)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "Ridgeline",
+          "current": null,
+          "rect": {
+            "x": 384.83416748046875,
+            "y": 269.0052490234375,
+            "width": 87.8751220703125,
+            "height": 461.989501953125,
+            "top": 269.0052490234375,
+            "right": 472.70928955078125,
+            "bottom": 730.9947509765625,
+            "left": 384.83416748046875
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(13.7411px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -215.275, -230)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "Falls",
+          "current": "true",
+          "rect": {
+            "x": 482.28125,
+            "y": 270,
+            "width": 375.4375,
+            "height": 460,
+            "top": 270,
+            "right": 857.71875,
+            "bottom": 730,
+            "left": 482.28125
+          },
+          "flexGrow": "4.3333",
+          "panelInlineTransform": "translate(0px, 0px)",
+          "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "mediaInlineTransform": "translate(-50%, -50%)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -229.016, -230)",
+          "grayscale": "0",
+          "dim": "0",
+          "filter": "grayscale(0)",
+          "labelOpacity": "1"
+        },
+        {
+          "label": "Harbour",
+          "current": null,
+          "rect": {
+            "x": 867.2907104492188,
+            "y": 269.0052490234375,
+            "width": 87.8751220703125,
+            "height": 461.989501953125,
+            "top": 269.0052490234375,
+            "right": 955.1658325195312,
+            "bottom": 730.9947509765625,
+            "left": 867.2907104492188
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-13.7411px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -242.757, -230)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "Skyline",
+          "current": null,
+          "rect": {
+            "x": 963.5169677734375,
+            "y": 269.0052490234375,
+            "width": 88.7073974609375,
+            "height": 461.989501953125,
+            "top": 269.0052490234375,
+            "right": 1052.224365234375,
+            "bottom": 730.9947509765625,
+            "left": 963.5169677734375
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        }
+      ]
+    },
+    "hoverStates": [
+      {
+        "rect": {
+          "x": 289,
+          "y": 270,
+          "width": 762,
+          "height": 460,
+          "top": 270,
+          "right": 1051,
+          "bottom": 730,
+          "left": 289
+        },
+        "flexDirection": "row",
+        "height": "460px",
+        "panels": [
+          {
+            "label": "Canyon",
+            "current": "true",
+            "rect": {
+              "x": 289,
+              "y": 270,
+              "width": 375.4375,
+              "height": 460,
+              "top": 270,
+              "right": 664.4375,
+              "bottom": 730,
+              "left": 289
+            },
+            "flexGrow": "4.3333",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -229.016, -230)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "Ridgeline",
+            "current": null,
+            "rect": {
+              "x": 674.8382568359375,
+              "y": 269.0052490234375,
+              "width": 86.21038818359375,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 761.0486450195312,
+              "bottom": 730.9947509765625,
+              "left": 674.8382568359375
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-13.7411px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -242.757, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Falls",
+            "current": null,
+            "rect": {
+              "x": 771.064453125,
+              "y": 269.0052490234375,
+              "width": 87.04278564453125,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 858.1072387695312,
+              "bottom": 730.9947509765625,
+              "left": 771.064453125
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Harbour",
+            "current": null,
+            "rect": {
+              "x": 867.2907104492188,
+              "y": 269.0052490234375,
+              "width": 87.8751220703125,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 955.1658325195312,
+              "bottom": 730.9947509765625,
+              "left": 867.2907104492188
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Skyline",
+            "current": null,
+            "rect": {
+              "x": 963.5169677734375,
+              "y": 269.0052490234375,
+              "width": 88.7073974609375,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 1052.224365234375,
+              "bottom": 730.9947509765625,
+              "left": 963.5169677734375
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 289,
+          "y": 270,
+          "width": 762,
+          "height": 460,
+          "top": 270,
+          "right": 1051,
+          "bottom": 730,
+          "left": 289
+        },
+        "flexDirection": "row",
+        "height": "460px",
+        "panels": [
+          {
+            "label": "Canyon",
+            "current": null,
+            "rect": {
+              "x": 287.77557373046875,
+              "y": 269.0052490234375,
+              "width": 88.70745849609375,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 376.4830322265625,
+              "bottom": 730.9947509765625,
+              "left": 287.77557373046875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(13.7411px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -215.275, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Ridgeline",
+            "current": "true",
+            "rect": {
+              "x": 385.640625,
+              "y": 270,
+              "width": 375.4375,
+              "height": 460,
+              "top": 270,
+              "right": 761.078125,
+              "bottom": 730,
+              "left": 385.640625
+            },
+            "flexGrow": "4.3333",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -229.016, -230)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "Falls",
+            "current": null,
+            "rect": {
+              "x": 771.064453125,
+              "y": 269.0052490234375,
+              "width": 87.04278564453125,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 858.1072387695312,
+              "bottom": 730.9947509765625,
+              "left": 771.064453125
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-13.7411px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -242.757, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Harbour",
+            "current": null,
+            "rect": {
+              "x": 867.2907104492188,
+              "y": 269.0052490234375,
+              "width": 87.8751220703125,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 955.1658325195312,
+              "bottom": 730.9947509765625,
+              "left": 867.2907104492188
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Skyline",
+            "current": null,
+            "rect": {
+              "x": 963.5169677734375,
+              "y": 269.0052490234375,
+              "width": 88.7073974609375,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 1052.224365234375,
+              "bottom": 730.9947509765625,
+              "left": 963.5169677734375
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 289,
+          "y": 270,
+          "width": 762,
+          "height": 460,
+          "top": 270,
+          "right": 1051,
+          "bottom": 730,
+          "left": 289
+        },
+        "flexDirection": "row",
+        "height": "460px",
+        "panels": [
+          {
+            "label": "Canyon",
+            "current": null,
+            "rect": {
+              "x": 287.77557373046875,
+              "y": 269.0052490234375,
+              "width": 88.70745849609375,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 376.4830322265625,
+              "bottom": 730.9947509765625,
+              "left": 287.77557373046875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -208.404, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Ridgeline",
+            "current": null,
+            "rect": {
+              "x": 384.83416748046875,
+              "y": 269.0052490234375,
+              "width": 87.8751220703125,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 472.70928955078125,
+              "bottom": 730.9947509765625,
+              "left": 384.83416748046875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(13.7411px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -215.275, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Falls",
+            "current": "true",
+            "rect": {
+              "x": 482.28125,
+              "y": 270,
+              "width": 375.4375,
+              "height": 460,
+              "top": 270,
+              "right": 857.71875,
+              "bottom": 730,
+              "left": 482.28125
+            },
+            "flexGrow": "4.3333",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -229.016, -230)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "Harbour",
+            "current": null,
+            "rect": {
+              "x": 867.2907104492188,
+              "y": 269.0052490234375,
+              "width": 87.8751220703125,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 955.1658325195312,
+              "bottom": 730.9947509765625,
+              "left": 867.2907104492188
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-13.7411px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -242.757, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Skyline",
+            "current": null,
+            "rect": {
+              "x": 963.5169677734375,
+              "y": 269.0052490234375,
+              "width": 88.7073974609375,
+              "height": 461.989501953125,
+              "top": 269.0052490234375,
+              "right": 1052.224365234375,
+              "bottom": 730.9947509765625,
+              "left": 963.5169677734375
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-20.6117px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -249.627, -230)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "url": "https://www.reactbits.dev/components/accordion-gallery",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "htmlClientWidth": 1440,
+      "htmlScrollWidth": 1440,
+      "bodyClientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 403 ()"
+    ],
+    "pageErrors": []
+  },
+  "localDesktop": {
+    "screenshot": "C:\\Users\\29201\\Documents\\ChatGPT\\个人作品集\\.worktrees\\selected-work-accordion\\portfolio-site\\design\\qa\\selected-work-accordion-desktop.png",
+    "initialUrl": "http://127.0.0.1:5174/#work",
+    "initial": {
+      "rect": {
+        "x": 40,
+        "y": 187.609375,
+        "width": 1360,
+        "height": 640,
+        "top": 187.609375,
+        "right": 1400,
+        "bottom": 827.609375,
+        "left": 40
+      },
+      "flexDirection": "row",
+      "height": "640px",
+      "panels": [
+        {
+          "label": "AETHER / 人工智能品牌系统",
+          "current": null,
+          "rect": {
+            "x": 30.601530075073242,
+            "y": 182.4427490234375,
+            "width": 333.1749267578125,
+            "height": 650.333251953125,
+            "top": 182.4427490234375,
+            "right": 363.77645683288574,
+            "bottom": 832.7760009765625,
+            "left": 30.601530075073242
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "VOID / 数字时装视觉实验",
+          "current": "true",
+          "rect": {
+            "x": 373.671875,
+            "y": 187.609375,
+            "width": 692.65625,
+            "height": 640,
+            "top": 187.609375,
+            "right": 1066.328125,
+            "bottom": 827.609375,
+            "left": 373.671875
+          },
+          "flexGrow": "2.1667",
+          "panelInlineTransform": "translate(0px, 0px)",
+          "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "mediaInlineTransform": "translate(-50%, -50%)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+          "grayscale": "0",
+          "dim": "0",
+          "filter": "grayscale(0)",
+          "labelOpacity": "1"
+        },
+        {
+          "label": "NOVA / 科技产品发布战役",
+          "current": null,
+          "rect": {
+            "x": 1076.2235107421875,
+            "y": 182.4427490234375,
+            "width": 333.1749267578125,
+            "height": 650.333251953125,
+            "top": 182.4427490234375,
+            "right": 1409.3984375,
+            "bottom": 832.7760009765625,
+            "left": 1076.2235107421875
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-25.3506px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -447.858, -320)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        }
+      ]
+    },
+    "hoverStates": [
+      {
+        "rect": {
+          "x": 40,
+          "y": 187.609375,
+          "width": 1360,
+          "height": 640,
+          "top": 187.609375,
+          "right": 1400,
+          "bottom": 827.609375,
+          "left": 40
+        },
+        "flexDirection": "row",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": "true",
+            "rect": {
+              "x": 40,
+              "y": 187.609375,
+              "width": 692.65625,
+              "height": 640,
+              "top": 187.609375,
+              "right": 732.65625,
+              "bottom": 827.609375,
+              "left": 40
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": null,
+            "rect": {
+              "x": 747.7705078125,
+              "y": 182.4427490234375,
+              "width": 322.5687255859375,
+              "height": 650.333251953125,
+              "top": 182.4427490234375,
+              "right": 1070.3392333984375,
+              "bottom": 832.7760009765625,
+              "left": 747.7705078125
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -447.858, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": null,
+            "rect": {
+              "x": 1076.2235107421875,
+              "y": 182.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 182.4427490234375,
+              "right": 1409.3984375,
+              "bottom": 832.7760009765625,
+              "left": 1076.2235107421875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-38.0259px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -460.534, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 40,
+          "y": 187.609375,
+          "width": 1360,
+          "height": 640,
+          "top": 187.609375,
+          "right": 1400,
+          "bottom": 827.609375,
+          "left": 40
+        },
+        "flexDirection": "row",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": null,
+            "rect": {
+              "x": 30.601530075073242,
+              "y": 182.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 182.4427490234375,
+              "right": 363.77645683288574,
+              "bottom": 832.7760009765625,
+              "left": 30.601530075073242
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": "true",
+            "rect": {
+              "x": 373.671875,
+              "y": 187.609375,
+              "width": 692.65625,
+              "height": 640,
+              "top": 187.609375,
+              "right": 1066.328125,
+              "bottom": 827.609375,
+              "left": 373.671875
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": null,
+            "rect": {
+              "x": 1076.2235107421875,
+              "y": 182.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 182.4427490234375,
+              "right": 1409.3984375,
+              "bottom": 832.7760009765625,
+              "left": 1076.2235107421875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -447.858, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 40,
+          "y": 187.609375,
+          "width": 1360,
+          "height": 640,
+          "top": 187.609375,
+          "right": 1400,
+          "bottom": 827.609375,
+          "left": 40
+        },
+        "flexDirection": "row",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": null,
+            "rect": {
+              "x": 30.601530075073242,
+              "y": 182.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 182.4427490234375,
+              "right": 363.77645683288574,
+              "bottom": 832.7760009765625,
+              "left": 30.601530075073242
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(38.0259px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -384.482, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": null,
+            "rect": {
+              "x": 369.66058349609375,
+              "y": 182.44248962402344,
+              "width": 322.584228515625,
+              "height": 650.333740234375,
+              "top": 182.44248962402344,
+              "right": 692.2448120117188,
+              "bottom": 832.7762298583984,
+              "left": 369.66058349609375
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": "true",
+            "rect": {
+              "x": 707.359375,
+              "y": 187.609375,
+              "width": 692.640625,
+              "height": 640,
+              "top": 187.609375,
+              "right": 1400,
+              "bottom": 827.609375,
+              "left": 707.359375
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          }
+        ]
+      }
+    ],
+    "tabSequence": [
+      {
+        "tag": "A",
+        "className": "wordmark",
+        "ariaLabel": "李留豪 首页",
+        "href": "#top"
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "ariaLabel": "关于",
+        "href": "#about"
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "ariaLabel": "项目",
+        "href": "#work"
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "ariaLabel": "优势",
+        "href": "#capabilities"
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "ariaLabel": "联系",
+        "href": "#contact"
+      },
+      {
+        "tag": "A",
+        "className": "header-contact",
+        "ariaLabel": null,
+        "href": "#contact"
+      },
+      {
+        "tag": "A",
+        "className": "text-link",
+        "ariaLabel": null,
+        "href": "#work"
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "ariaLabel": null,
+        "href": "mailto:2920177737@qq.com"
+      },
+      {
+        "tag": "DIV",
+        "className": "ag-panel ag-panel--active",
+        "ariaLabel": "AETHER / 人工智能品牌系统",
+        "href": null
+      }
+    ],
+    "focusedBeforeArrow": "AETHER / 人工智能品牌系统",
+    "focusedAfterArrow": "VOID / 数字时装视觉实验",
+    "afterArrow": {
+      "rect": {
+        "x": 40,
+        "y": 1061.609375,
+        "width": 1360,
+        "height": 640,
+        "top": 1061.609375,
+        "right": 1400,
+        "bottom": 1701.609375,
+        "left": 40
+      },
+      "flexDirection": "row",
+      "height": "640px",
+      "panels": [
+        {
+          "label": "AETHER / 人工智能品牌系统",
+          "current": null,
+          "rect": {
+            "x": 30.601530075073242,
+            "y": 1056.4427490234375,
+            "width": 333.1749267578125,
+            "height": 650.333251953125,
+            "top": 1056.4427490234375,
+            "right": 363.77645683288574,
+            "bottom": 1706.7760009765625,
+            "left": 30.601530075073242
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "VOID / 数字时装视觉实验",
+          "current": "true",
+          "rect": {
+            "x": 373.671875,
+            "y": 1061.609375,
+            "width": 692.65625,
+            "height": 640,
+            "top": 1061.609375,
+            "right": 1066.328125,
+            "bottom": 1701.609375,
+            "left": 373.671875
+          },
+          "flexGrow": "2.1667",
+          "panelInlineTransform": "translate(0px, 0px)",
+          "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "mediaInlineTransform": "translate(-50%, -50%)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+          "grayscale": "0",
+          "dim": "0",
+          "filter": "grayscale(0)",
+          "labelOpacity": "1"
+        },
+        {
+          "label": "NOVA / 科技产品发布战役",
+          "current": null,
+          "rect": {
+            "x": 1076.2235107421875,
+            "y": 1056.4427490234375,
+            "width": 333.1749267578125,
+            "height": 650.333251953125,
+            "top": 1056.4427490234375,
+            "right": 1409.3984375,
+            "bottom": 1706.7760009765625,
+            "left": 1076.2235107421875
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-25.3506px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -447.858, -320)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        }
+      ]
+    },
+    "keyboardStates": [
+      {
+        "rect": {
+          "x": 40,
+          "y": 190.609375,
+          "width": 1360,
+          "height": 640,
+          "top": 190.609375,
+          "right": 1400,
+          "bottom": 830.609375,
+          "left": 40
+        },
+        "flexDirection": "row",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": "true",
+            "rect": {
+              "x": 30.601530075073242,
+              "y": 185.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 185.4427490234375,
+              "right": 363.77645683288574,
+              "bottom": 835.7760009765625,
+              "left": 30.601530075073242
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": null,
+            "rect": {
+              "x": 373.671875,
+              "y": 190.609375,
+              "width": 692.65625,
+              "height": 640,
+              "top": 190.609375,
+              "right": 1066.328125,
+              "bottom": 830.609375,
+              "left": 373.671875
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": null,
+            "rect": {
+              "x": 1076.2235107421875,
+              "y": 185.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 185.4427490234375,
+              "right": 1409.3984375,
+              "bottom": 835.7760009765625,
+              "left": 1076.2235107421875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -447.858, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 40,
+          "y": 1061.609375,
+          "width": 1360,
+          "height": 640,
+          "top": 1061.609375,
+          "right": 1400,
+          "bottom": 1701.609375,
+          "left": 40
+        },
+        "flexDirection": "row",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": null,
+            "rect": {
+              "x": 30.601530075073242,
+              "y": 1056.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 1056.4427490234375,
+              "right": 363.77645683288574,
+              "bottom": 1706.7760009765625,
+              "left": 30.601530075073242
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": "true",
+            "rect": {
+              "x": 373.671875,
+              "y": 1061.609375,
+              "width": 692.65625,
+              "height": 640,
+              "top": 1061.609375,
+              "right": 1066.328125,
+              "bottom": 1701.609375,
+              "left": 373.671875
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": null,
+            "rect": {
+              "x": 1076.2235107421875,
+              "y": 1056.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 1056.4427490234375,
+              "right": 1409.3984375,
+              "bottom": 1706.7760009765625,
+              "left": 1076.2235107421875
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, 0.139173, 0, 0, 1, 0, 0, -0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -447.858, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 40,
+          "y": 217.609375,
+          "width": 1360,
+          "height": 640,
+          "top": 217.609375,
+          "right": 1400,
+          "bottom": 857.609375,
+          "left": 40
+        },
+        "flexDirection": "row",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": null,
+            "rect": {
+              "x": 30.601530075073242,
+              "y": 212.4427490234375,
+              "width": 333.1749267578125,
+              "height": 650.333251953125,
+              "top": 212.4427490234375,
+              "right": 363.77645683288574,
+              "bottom": 862.7760009765625,
+              "left": 30.601530075073242
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(38.0259px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -384.482, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": null,
+            "rect": {
+              "x": 369.66058349609375,
+              "y": 212.44248962402344,
+              "width": 322.584228515625,
+              "height": 650.333740234375,
+              "top": 212.44248962402344,
+              "right": 692.2448120117188,
+              "bottom": 862.7762298583984,
+              "left": 369.66058349609375
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "matrix3d(0.990268, 0, -0.139173, 0, 0, 1, 0, 0, 0.139173, 0, 0.990268, 0, 0, 0, 0, 1)",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(25.3506px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -397.157, -320)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": "true",
+            "rect": {
+              "x": 707.359375,
+              "y": 217.609375,
+              "width": 692.640625,
+              "height": 640,
+              "top": 217.609375,
+              "right": 1400,
+              "bottom": 857.609375,
+              "left": 707.359375
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -422.508, -320)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          }
+        ]
+      }
+    ],
+    "keyboardFocus": [
+      "AETHER / 人工智能品牌系统",
+      "VOID / 数字时装视觉实验",
+      "NOVA / 科技产品发布战役"
+    ],
+    "urlBeforeClick": "http://127.0.0.1:5174/#work",
+    "urlAfterClick": "http://127.0.0.1:5174/#work",
+    "pageCountBeforeClick": 1,
+    "pageCountAfterClick": 1,
+    "metrics": {
+      "url": "http://127.0.0.1:5174/#work",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "htmlClientWidth": 1440,
+      "htmlScrollWidth": 1440,
+      "bodyClientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0
+    },
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "referenceMobile": {
+    "screenshot": "C:\\Users\\29201\\Documents\\ChatGPT\\个人作品集\\.worktrees\\selected-work-accordion\\portfolio-site\\design\\qa\\selected-work-accordion-reference-mobile.png",
+    "initial": {
+      "rect": {
+        "x": 41,
+        "y": 322,
+        "width": 308,
+        "height": 460,
+        "top": 322,
+        "right": 349,
+        "bottom": 782,
+        "left": 41
+      },
+      "flexDirection": "column",
+      "height": "460px",
+      "panels": [
+        {
+          "label": "Canyon",
+          "current": null,
+          "rect": {
+            "x": 41,
+            "y": 322,
+            "width": 308,
+            "height": 84,
+            "top": 322,
+            "right": 349,
+            "bottom": 406,
+            "left": 41
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(7.6509px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -146.349, -85.0078)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "Ridgeline",
+          "current": null,
+          "rect": {
+            "x": 41,
+            "y": 416,
+            "width": 308,
+            "height": 84,
+            "top": 416,
+            "right": 349,
+            "bottom": 500,
+            "left": 41
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(5.1006px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -148.899, -85.0078)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "Falls",
+          "current": "true",
+          "rect": {
+            "x": 41,
+            "y": 510,
+            "width": 308,
+            "height": 84,
+            "top": 510,
+            "right": 349,
+            "bottom": 594,
+            "left": 41
+          },
+          "flexGrow": "4.3333",
+          "panelInlineTransform": "translate(0px, 0px)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -154, -85.0078)",
+          "grayscale": "0",
+          "dim": "0",
+          "filter": "grayscale(0)",
+          "labelOpacity": "1"
+        },
+        {
+          "label": "Harbour",
+          "current": null,
+          "rect": {
+            "x": 41,
+            "y": 604,
+            "width": 308,
+            "height": 84,
+            "top": 604,
+            "right": 349,
+            "bottom": 688,
+            "left": 41
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-5.1006px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -159.101, -85.0078)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "Skyline",
+          "current": null,
+          "rect": {
+            "x": 41,
+            "y": 698,
+            "width": 308,
+            "height": 84,
+            "top": 698,
+            "right": 349,
+            "bottom": 782,
+            "left": 41
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        }
+      ]
+    },
+    "hoverStates": [
+      {
+        "rect": {
+          "x": 41,
+          "y": 322,
+          "width": 308,
+          "height": 460,
+          "top": 322,
+          "right": 349,
+          "bottom": 782,
+          "left": 41
+        },
+        "flexDirection": "column",
+        "height": "460px",
+        "panels": [
+          {
+            "label": "Canyon",
+            "current": "true",
+            "rect": {
+              "x": 41,
+              "y": 322,
+              "width": 308,
+              "height": 84,
+              "top": 322,
+              "right": 349,
+              "bottom": 406,
+              "left": 41
+            },
+            "flexGrow": "4.3333",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -154, -85.0078)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "Ridgeline",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 416,
+              "width": 308,
+              "height": 84,
+              "top": 416,
+              "right": 349,
+              "bottom": 500,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-5.1006px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -159.101, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Falls",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 510,
+              "width": 308,
+              "height": 84,
+              "top": 510,
+              "right": 349,
+              "bottom": 594,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Harbour",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 604,
+              "width": 308,
+              "height": 84,
+              "top": 604,
+              "right": 349,
+              "bottom": 688,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Skyline",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 698,
+              "width": 308,
+              "height": 84,
+              "top": 698,
+              "right": 349,
+              "bottom": 782,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 41,
+          "y": 322,
+          "width": 308,
+          "height": 460,
+          "top": 322,
+          "right": 349,
+          "bottom": 782,
+          "left": 41
+        },
+        "flexDirection": "column",
+        "height": "460px",
+        "panels": [
+          {
+            "label": "Canyon",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 322,
+              "width": 308,
+              "height": 84,
+              "top": 322,
+              "right": 349,
+              "bottom": 406,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(5.1006px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -148.899, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Ridgeline",
+            "current": "true",
+            "rect": {
+              "x": 41,
+              "y": 416,
+              "width": 308,
+              "height": 84,
+              "top": 416,
+              "right": 349,
+              "bottom": 500,
+              "left": 41
+            },
+            "flexGrow": "4.3333",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -154, -85.0078)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "Falls",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 510,
+              "width": 308,
+              "height": 84,
+              "top": 510,
+              "right": 349,
+              "bottom": 594,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-5.1006px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -159.101, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Harbour",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 604,
+              "width": 308,
+              "height": 84,
+              "top": 604,
+              "right": 349,
+              "bottom": 688,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Skyline",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 698,
+              "width": 308,
+              "height": 84,
+              "top": 698,
+              "right": 349,
+              "bottom": 782,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 41,
+          "y": 322,
+          "width": 308,
+          "height": 460,
+          "top": 322,
+          "right": 349,
+          "bottom": 782,
+          "left": 41
+        },
+        "flexDirection": "column",
+        "height": "460px",
+        "panels": [
+          {
+            "label": "Canyon",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 322,
+              "width": 308,
+              "height": 84,
+              "top": 322,
+              "right": 349,
+              "bottom": 406,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -146.349, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Ridgeline",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 416,
+              "width": 308,
+              "height": 84,
+              "top": 416,
+              "right": 349,
+              "bottom": 500,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(5.1006px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -148.899, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Falls",
+            "current": "true",
+            "rect": {
+              "x": 41,
+              "y": 510,
+              "width": 308,
+              "height": 84,
+              "top": 510,
+              "right": 349,
+              "bottom": 594,
+              "left": 41
+            },
+            "flexGrow": "4.3333",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -154, -85.0078)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "Harbour",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 604,
+              "width": 308,
+              "height": 84,
+              "top": 604,
+              "right": 349,
+              "bottom": 688,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-5.1006px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -159.101, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "Skyline",
+            "current": null,
+            "rect": {
+              "x": 41,
+              "y": 698,
+              "width": 308,
+              "height": 84,
+              "top": 698,
+              "right": 349,
+              "bottom": 782,
+              "left": 41
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-7.6509px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -161.651, -85.0078)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "url": "https://www.reactbits.dev/components/accordion-gallery",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "htmlClientWidth": 390,
+      "htmlScrollWidth": 390,
+      "bodyClientWidth": 390,
+      "bodyScrollWidth": 513,
+      "overflowX": 0
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 403 ()"
+    ],
+    "pageErrors": []
+  },
+  "localMobile": {
+    "screenshot": "C:\\Users\\29201\\Documents\\ChatGPT\\个人作品集\\.worktrees\\selected-work-accordion\\portfolio-site\\design\\qa\\selected-work-accordion-mobile.png",
+    "initial": {
+      "rect": {
+        "x": 18,
+        "y": 119.828125,
+        "width": 354,
+        "height": 640,
+        "top": 119.828125,
+        "right": 372,
+        "bottom": 759.828125,
+        "left": 18
+      },
+      "flexDirection": "column",
+      "height": "640px",
+      "panels": [
+        {
+          "label": "AETHER / 人工智能品牌系统",
+          "current": null,
+          "rect": {
+            "x": 18,
+            "y": 119.828125,
+            "width": 354,
+            "height": 146.875,
+            "top": 119.828125,
+            "right": 372,
+            "bottom": 266.703125,
+            "left": 18
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(8deg)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(6.2044px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -170.796, -103.406)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        },
+        {
+          "label": "VOID / 数字时装视觉实验",
+          "current": "true",
+          "rect": {
+            "x": 18,
+            "y": 280.703125,
+            "width": 354,
+            "height": 318.25,
+            "top": 280.703125,
+            "right": 372,
+            "bottom": 598.953125,
+            "left": 18
+          },
+          "flexGrow": "2.1667",
+          "panelInlineTransform": "translate(0px, 0px)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -177, -103.406)",
+          "grayscale": "0",
+          "dim": "0",
+          "filter": "grayscale(0)",
+          "labelOpacity": "1"
+        },
+        {
+          "label": "NOVA / 科技产品发布战役",
+          "current": null,
+          "rect": {
+            "x": 18,
+            "y": 612.953125,
+            "width": 354,
+            "height": 146.875,
+            "top": 612.953125,
+            "right": 372,
+            "bottom": 759.828125,
+            "left": 18
+          },
+          "flexGrow": "1",
+          "panelInlineTransform": "rotateY(-8deg)",
+          "panelTransform": "none",
+          "mediaInlineTransform": "translate(-50%, -50%) translate(-6.2044px, 0px)",
+          "mediaTransform": "matrix(1, 0, 0, 1, -183.204, -103.406)",
+          "grayscale": "1",
+          "dim": "0.35",
+          "filter": "grayscale(1)",
+          "labelOpacity": "0"
+        }
+      ]
+    },
+    "selectedStates": [
+      {
+        "rect": {
+          "x": 18,
+          "y": 119.828125,
+          "width": 354,
+          "height": 640,
+          "top": 119.828125,
+          "right": 372,
+          "bottom": 759.828125,
+          "left": 18
+        },
+        "flexDirection": "column",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": "true",
+            "rect": {
+              "x": 18,
+              "y": 119.828125,
+              "width": 354,
+              "height": 318.25,
+              "top": 119.828125,
+              "right": 372,
+              "bottom": 438.078125,
+              "left": 18
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -177, -103.406)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": null,
+            "rect": {
+              "x": 18,
+              "y": 452.078125,
+              "width": 354,
+              "height": 146.875,
+              "top": 452.078125,
+              "right": 372,
+              "bottom": 598.953125,
+              "left": 18
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-6.2044px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -183.204, -103.406)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": null,
+            "rect": {
+              "x": 18,
+              "y": 612.953125,
+              "width": 354,
+              "height": 146.875,
+              "top": 612.953125,
+              "right": 372,
+              "bottom": 759.828125,
+              "left": 18
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-9.3066px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -186.307, -103.406)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 18,
+          "y": 119.828125,
+          "width": 354,
+          "height": 640,
+          "top": 119.828125,
+          "right": 372,
+          "bottom": 759.828125,
+          "left": 18
+        },
+        "flexDirection": "column",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": null,
+            "rect": {
+              "x": 18,
+              "y": 119.828125,
+              "width": 354,
+              "height": 146.875,
+              "top": 119.828125,
+              "right": 372,
+              "bottom": 266.703125,
+              "left": 18
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(6.2044px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -170.796, -103.406)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": "true",
+            "rect": {
+              "x": 18,
+              "y": 280.703125,
+              "width": 354,
+              "height": 318.25,
+              "top": 280.703125,
+              "right": 372,
+              "bottom": 598.953125,
+              "left": 18
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -177, -103.406)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": null,
+            "rect": {
+              "x": 18,
+              "y": 612.953125,
+              "width": 354,
+              "height": 146.875,
+              "top": 612.953125,
+              "right": 372,
+              "bottom": 759.828125,
+              "left": 18
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(-8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(-6.2044px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -183.204, -103.406)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          }
+        ]
+      },
+      {
+        "rect": {
+          "x": 18,
+          "y": 119.828125,
+          "width": 354,
+          "height": 640,
+          "top": 119.828125,
+          "right": 372,
+          "bottom": 759.828125,
+          "left": 18
+        },
+        "flexDirection": "column",
+        "height": "640px",
+        "panels": [
+          {
+            "label": "AETHER / 人工智能品牌系统",
+            "current": null,
+            "rect": {
+              "x": 18,
+              "y": 119.828125,
+              "width": 354,
+              "height": 146.875,
+              "top": 119.828125,
+              "right": 372,
+              "bottom": 266.703125,
+              "left": 18
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(9.3066px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -167.693, -103.406)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "VOID / 数字时装视觉实验",
+            "current": null,
+            "rect": {
+              "x": 18,
+              "y": 280.703125,
+              "width": 354,
+              "height": 146.875,
+              "top": 280.703125,
+              "right": 372,
+              "bottom": 427.578125,
+              "left": 18
+            },
+            "flexGrow": "1",
+            "panelInlineTransform": "rotateY(8deg)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%) translate(6.2044px, 0px)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -170.796, -103.406)",
+            "grayscale": "1",
+            "dim": "0.35",
+            "filter": "grayscale(1)",
+            "labelOpacity": "0"
+          },
+          {
+            "label": "NOVA / 科技产品发布战役",
+            "current": "true",
+            "rect": {
+              "x": 18,
+              "y": 441.578125,
+              "width": 354,
+              "height": 318.25,
+              "top": 441.578125,
+              "right": 372,
+              "bottom": 759.828125,
+              "left": 18
+            },
+            "flexGrow": "2.1667",
+            "panelInlineTransform": "translate(0px, 0px)",
+            "panelTransform": "none",
+            "mediaInlineTransform": "translate(-50%, -50%)",
+            "mediaTransform": "matrix(1, 0, 0, 1, -177, -103.406)",
+            "grayscale": "0",
+            "dim": "0",
+            "filter": "grayscale(0)",
+            "labelOpacity": "1"
+          }
+        ]
+      }
+    ],
+    "readability": [
+      {
+        "label": "AETHER / 人工智能品牌系统",
+        "panelRect": {
+          "x": 18,
+          "y": 119.828125,
+          "width": 354,
+          "height": 146.875,
+          "top": 119.828125,
+          "right": 372,
+          "bottom": 266.703125,
+          "left": 18
+        },
+        "textRect": {
+          "x": 4,
+          "y": 119.828125,
+          "width": 354,
+          "height": 146.875,
+          "top": 119.828125,
+          "right": 358,
+          "bottom": 266.703125,
+          "left": 4
+        },
+        "textScrollWidth": 354,
+        "textClientWidth": 354,
+        "textScrollHeight": 147,
+        "textClientHeight": 147
+      },
+      {
+        "label": "VOID / 数字时装视觉实验",
+        "panelRect": {
+          "x": 18,
+          "y": 280.703125,
+          "width": 354,
+          "height": 146.875,
+          "top": 280.703125,
+          "right": 372,
+          "bottom": 427.578125,
+          "left": 18
+        },
+        "textRect": {
+          "x": 4,
+          "y": 280.703125,
+          "width": 354,
+          "height": 146.875,
+          "top": 280.703125,
+          "right": 358,
+          "bottom": 427.578125,
+          "left": 4
+        },
+        "textScrollWidth": 354,
+        "textClientWidth": 354,
+        "textScrollHeight": 147,
+        "textClientHeight": 147
+      },
+      {
+        "label": "NOVA / 科技产品发布战役",
+        "panelRect": {
+          "x": 18,
+          "y": 441.578125,
+          "width": 354,
+          "height": 318.25,
+          "top": 441.578125,
+          "right": 372,
+          "bottom": 759.828125,
+          "left": 18
+        },
+        "textRect": {
+          "x": 18,
+          "y": 441.578125,
+          "width": 354,
+          "height": 318.25,
+          "top": 441.578125,
+          "right": 372,
+          "bottom": 759.828125,
+          "left": 18
+        },
+        "textScrollWidth": 354,
+        "textClientWidth": 354,
+        "textScrollHeight": 318,
+        "textClientHeight": 318
+      }
+    ],
+    "metrics": {
+      "url": "http://127.0.0.1:5174/#work",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "htmlClientWidth": 390,
+      "htmlScrollWidth": 390,
+      "bodyClientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0
+    },
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "desktopComparison": "C:\\Users\\29201\\Documents\\ChatGPT\\个人作品集\\.worktrees\\selected-work-accordion\\portfolio-site\\design\\qa\\selected-work-accordion-comparison-desktop.png",
+  "mobileComparison": "C:\\Users\\29201\\Documents\\ChatGPT\\个人作品集\\.worktrees\\selected-work-accordion\\portfolio-site\\design\\qa\\selected-work-accordion-comparison-mobile.png"
+}
