@@ -26,6 +26,11 @@ describe("AccordionGallery", () => {
     expect(panels[1]).toHaveAttribute("aria-current", "true");
     expect(within(gallery).queryByRole("link")).not.toBeInTheDocument();
 
+    within(gallery).getAllByRole("img").forEach(image => {
+      expect(image).toHaveAttribute("loading", "lazy");
+      expect(image).toHaveAttribute("decoding", "async");
+    });
+
     fireEvent.mouseEnter(panels[0]);
     expect(panels[0]).toHaveAttribute("aria-current", "true");
     expect(onSelect).toHaveBeenLastCalledWith(items[0], 0);

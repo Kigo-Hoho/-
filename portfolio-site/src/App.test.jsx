@@ -88,13 +88,10 @@ describe("portfolio page", () => {
       "src",
       portfolioContent.projects[0].displayImage,
     );
-    screen
-      .getAllByRole("img")
-      .filter(image => !image.closest(".accordion-gallery"))
-      .forEach((image) => {
-        expect(image).toHaveAttribute("loading", "lazy");
-        expect(image).toHaveAttribute("decoding", "async");
-      });
+    screen.getAllByRole("img").forEach((image) => {
+      expect(image).toHaveAttribute("loading", "lazy");
+      expect(image).toHaveAttribute("decoding", "async");
+    });
   });
 
   it("renders the projects as a non-navigating interactive gallery", () => {
