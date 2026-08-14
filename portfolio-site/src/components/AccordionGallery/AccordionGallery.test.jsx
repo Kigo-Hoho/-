@@ -20,7 +20,7 @@ describe("AccordionGallery", () => {
       />,
     );
 
-    const gallery = screen.getByRole("list", { name: "绮鹃€夐」鐩氦浜掔敾寤?" });
+    const gallery = screen.getByRole("list", { name: "精选项目交互画廊" });
     const panels = within(gallery).getAllByRole("listitem");
     expect(panels).toHaveLength(3);
     expect(panels[1]).toHaveAttribute("aria-current", "true");
@@ -47,7 +47,7 @@ describe("AccordionGallery", () => {
   it("renders an empty list safely", () => {
     render(<AccordionGallery items={[]} duration={0} />);
     expect(
-      screen.getByRole("list", { name: "绮鹃€夐」鐩氦浜掔敾寤?" }),
+      screen.getByRole("list", { name: "精选项目交互画廊" }),
     ).toBeEmptyDOMElement();
   });
 
@@ -63,5 +63,68 @@ describe("AccordionGallery", () => {
     fireEvent.keyDown(document.activeElement, { key: "ArrowRight" });
     expect(panels[2]).toHaveAttribute("aria-current", "true");
     expect(document.activeElement).toBe(panels[2]);
+  });
+
+  it("reconciles selection when items and defaultIndex change", () => {
+    const { rerender } = render(
+      <AccordionGallery items={[]} defaultIndex={1} duration={0} />,
+    );
+    expect(screen.queryAllByRole("listitem")).toHaveLength(0);
+
+    rerender(<AccordionGallery items={items} defaultIndex={1} duration={0} />);
+    let panels = screen.getAllByRole("listitem");
+    expect(panels[1]).toHaveAttribute("aria-current", "true");
+
+    fireEvent.mouseEnter(panels[2]);
+    rerender(
+      <AccordionGallery items={items.slice(0, 2)} defaultIndex={1} duration={0} />,
+    );
+    panels = screen.getAllByRole("listitem");
+    expect(panels[1]).toHaveAttribute("aria-current", "true");
+
+    rerender(
+      <AccordionGallery items={items.slice(0, 2)} defaultIndex={0} duration={0} />,
+    );
+    panels = screen.getAllByRole("listitem");
+    expect(panels[0]).toHaveAttribute("aria-current", "true");
+  });
+
+  it("notifies once when arrow selection also moves focus", () => {
+    const onSelect = vi.fn();
+    render(
+      <AccordionGallery
+        items={items}
+        defaultIndex={1}
+        duration={0}
+        onSelect={onSelect}
+      />,
+    );
+    const panels = screen.getAllByRole("listitem");
+
+    panels[0].focus();
+    onSelect.mockClear();
+    fireEvent.keyDown(document.activeElement, { key: "ArrowRight" });
+
+    expect(onSelect).toHaveBeenCalledTimes(1);
+    expect(onSelect).toHaveBeenCalledWith(items[1], 1);
+  });
+
+  it("notifies once when a pointer gesture focuses and clicks a panel", () => {
+    const onSelect = vi.fn();
+    render(
+      <AccordionGallery
+        items={items}
+        defaultIndex={1}
+        duration={0}
+        onSelect={onSelect}
+      />,
+    );
+    const panels = screen.getAllByRole("listitem");
+
+    fireEvent.focus(panels[0]);
+    fireEvent.click(panels[0]);
+
+    expect(onSelect).toHaveBeenCalledTimes(1);
+    expect(onSelect).toHaveBeenCalledWith(items[0], 0);
   });
 });

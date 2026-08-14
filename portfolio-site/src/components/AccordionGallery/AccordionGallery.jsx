@@ -8,7 +8,7 @@ const AccordionGallery = ({
   defaultIndex = 0,
   onSelect,
   renderLabel,
-  ariaLabel = "绮鹃€夐」鐩氦浜掔敾寤?",
+  ariaLabel = "精选项目交互画廊",
   accentColor = "#ffffff",
   overlayColor = "#060010",
   textColor = "#ffffff",
@@ -41,6 +41,8 @@ const AccordionGallery = ({
     ? Math.min(Math.max(defaultIndex, 0), count - 1)
     : -1;
   const [active, setActive] = useState(initialIndex);
+  const activeRef = useRef(initialIndex);
+  const previousDefaultIndexRef = useRef(defaultIndex);
   const prefersReduced =
     typeof window !== "undefined" && window.matchMedia
       ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -48,12 +50,28 @@ const AccordionGallery = ({
 
   const select = useCallback(
     index => {
-      if (index < 0 || index >= count) return;
+      if (index < 0 || index >= count || activeRef.current === index) return;
+      activeRef.current = index;
       setActive(index);
       onSelect?.(items[index], index);
     },
     [count, items, onSelect],
   );
+
+  useEffect(() => {
+    const defaultChanged = previousDefaultIndexRef.current !== defaultIndex;
+    previousDefaultIndexRef.current = defaultIndex;
+    const nextActive = count
+      ? defaultChanged || activeRef.current < 0
+        ? Math.min(Math.max(defaultIndex, 0), count - 1)
+        : Math.min(activeRef.current, count - 1)
+      : -1;
+
+    if (activeRef.current !== nextActive) {
+      activeRef.current = nextActive;
+      setActive(nextActive);
+    }
+  }, [count, defaultIndex]);
 
   const applyLayout = useCallback(
     animate => {

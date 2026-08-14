@@ -19,7 +19,7 @@ export function SelectedWork({ projects, onProjectSelect }) {
       <AccordionGallery
         items={items}
         defaultIndex={1}
-        ariaLabel="绮鹃€夐」鐩氦浜掔敾寤?"
+        ariaLabel="精选项目交互画廊"
         accentColor="#c7ff00"
         overlayColor="#050505"
         textColor="#f2f2ef"

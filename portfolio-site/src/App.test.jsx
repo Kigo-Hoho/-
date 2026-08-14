@@ -97,7 +97,7 @@ describe("portfolio page", () => {
   it("renders the projects as a non-navigating interactive gallery", () => {
     render(<App />);
 
-    const gallery = screen.getByRole("list", { name: "绮鹃€夐」鐩氦浜掔敾寤?" });
+    const gallery = screen.getByRole("list", { name: "精选项目交互画廊" });
     const panels = within(gallery).getAllByRole("listitem");
     expect(panels).toHaveLength(portfolioContent.projects.length);
     expect(panels[1]).toHaveAttribute("aria-current", "true");
