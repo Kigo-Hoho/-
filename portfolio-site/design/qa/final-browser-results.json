@@ -1,0 +1,224 @@
+[
+  {
+    "spec": {
+      "name": "desktop-final-v3",
+      "width": 1440,
+      "height": 1000
+    },
+    "status": 200,
+    "errors": [],
+    "checks": {
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "pageHeight": 4637,
+      "header": {
+        "position": "sticky",
+        "top": 0,
+        "height": 76
+      },
+      "navVisible": true,
+      "images": [
+        {
+          "src": "/assets/profile-portrait.webp",
+          "naturalWidth": 1000,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-aether.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-void.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-nova.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-aether.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-void.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-nova.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/hero-background.webp",
+          "naturalWidth": 1920,
+          "complete": true
+        }
+      ],
+      "video": {
+        "readyState": 4,
+        "muted": true,
+        "autoplay": true,
+        "loop": true
+      },
+      "projectTargets": [
+        "http://127.0.0.2:4173/assets/project-aether.png",
+        "http://127.0.0.2:4173/assets/project-void.png",
+        "http://127.0.0.2:4173/assets/project-nova.png"
+      ],
+      "mailto": "mailto:2920177737@qq.com?subject=Portfolio%20Collaboration"
+    }
+  },
+  {
+    "spec": {
+      "name": "tablet-final-v3",
+      "width": 980,
+      "height": 900
+    },
+    "status": 200,
+    "errors": [],
+    "checks": {
+      "clientWidth": 980,
+      "scrollWidth": 980,
+      "pageHeight": 5399,
+      "header": {
+        "position": "sticky",
+        "top": 0,
+        "height": 76
+      },
+      "navVisible": true,
+      "images": [
+        {
+          "src": "/assets/profile-portrait.webp",
+          "naturalWidth": 1000,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-aether.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-void.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-nova.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-aether.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-void.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-nova.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/hero-background.webp",
+          "naturalWidth": 1920,
+          "complete": true
+        }
+      ],
+      "video": {
+        "readyState": 4,
+        "muted": true,
+        "autoplay": true,
+        "loop": true
+      },
+      "projectTargets": [
+        "http://127.0.0.2:4173/assets/project-aether.png",
+        "http://127.0.0.2:4173/assets/project-void.png",
+        "http://127.0.0.2:4173/assets/project-nova.png"
+      ],
+      "mailto": "mailto:2920177737@qq.com?subject=Portfolio%20Collaboration"
+    }
+  },
+  {
+    "spec": {
+      "name": "mobile-final-v3",
+      "width": 390,
+      "height": 844
+    },
+    "status": 200,
+    "errors": [],
+    "checks": {
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "pageHeight": 7198,
+      "header": {
+        "position": "sticky",
+        "top": 0,
+        "height": 96
+      },
+      "navVisible": true,
+      "images": [
+        {
+          "src": "/assets/profile-portrait.webp",
+          "naturalWidth": 1000,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-aether.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-void.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-nova.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-aether.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-void.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/project-nova.webp",
+          "naturalWidth": 1200,
+          "complete": true
+        },
+        {
+          "src": "/assets/hero-background.webp",
+          "naturalWidth": 1920,
+          "complete": true
+        }
+      ],
+      "video": {
+        "readyState": 4,
+        "muted": true,
+        "autoplay": true,
+        "loop": true
+      },
+      "projectTargets": [
+        "http://127.0.0.2:4173/assets/project-aether.png",
+        "http://127.0.0.2:4173/assets/project-void.png",
+        "http://127.0.0.2:4173/assets/project-nova.png"
+      ],
+      "mailto": "mailto:2920177737@qq.com?subject=Portfolio%20Collaboration"
+    }
+  }
+]

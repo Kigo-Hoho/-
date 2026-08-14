@@ -1,0 +1,32 @@
+{
+  "desktop": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "pageHeight": 4561,
+    "h1": "塑造视觉，\n也塑造感知",
+    "navVisible": true,
+    "projectCount": 3,
+    "videoReady": 1
+  },
+  "tablet": {
+    "scrollWidth": 980,
+    "clientWidth": 980,
+    "pageHeight": 5323,
+    "h1": "塑造视觉，\n也塑造感知",
+    "navVisible": false,
+    "projectCount": 3,
+    "videoReady": 1
+  },
+  "mobile": {
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "pageHeight": 7102,
+    "h1": "塑造视觉，\n也塑造感知",
+    "navVisible": false,
+    "projectCount": 3,
+    "videoReady": 4
+  },
+  "consoleErrors": [
+    "desktop: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}
