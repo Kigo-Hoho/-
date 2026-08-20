@@ -144,3 +144,40 @@ prior final result: passed
 ## Final Result
 
 final result: passed
+
+## Hero Particle Text
+
+- QA date: 2026-08-20
+- Local target: `http://127.0.0.1:5174/`
+- Capture tool: Playwright 1.62 Chromium, headless, device scale factor 1; source browsing was not needed because accepted source evidence already existed locally.
+- Viewports: desktop 1440 x 1000; mobile 390 x 844.
+- Source formed-state evidence: `design/qa/particle-text-reference-desktop-clean.png` and `design/qa/particle-text-reference-mobile-clean.png`.
+- Source pointer-state evidence: `design/qa/particle-text-reference-desktop-hover.png` and `design/qa/particle-text-reference-mobile-hover.png`.
+- Local formed-state evidence: `design/qa/hero-particle-local-desktop-formed.png` and `design/qa/hero-particle-local-mobile-formed.png`.
+- Local pointer-state evidence: `design/qa/hero-particle-local-desktop-repel.png` and `design/qa/hero-particle-local-mobile-repel.png`.
+- Same-viewport combined evidence: `design/qa/hero-particle-comparison-desktop.png` and `design/qa/hero-particle-comparison-mobile.png`; each places source clean beside local formed and source hover beside local repel at native 1x dimensions without cropping or independent scaling.
+- Machine-readable browser evidence: `design/qa/hero-particle-results.json`.
+
+### Formed and repel review
+
+- Desktop and mobile local captures waited for `document.fonts.ready`, the particle-ready state, and 2700 ms after navigation before recording the formed state. The local settled particles retain the source's dotted density, white-to-violet glow, readable gather, and subtle idle variation.
+- The pointer then moved through the horizontal center of the first headline line over 12 steps; after 700 ms, both viewport captures show a rounded empty cavity with displaced particles around its edge, matching the source interaction behavior.
+- The exact two-line DOM order is `塑造视觉，` then `也塑造感知。`; the combined rendered headline is `塑造视觉，也塑造感知。`. All Chinese glyphs remain legible and inside the particle stage.
+- There is one decorative Canvas and one visible headline at each viewport. The semantic H1 remains available while its duplicate visual rendering is clipped only after Canvas readiness.
+- Visual inspection found no duplicate visible title, clipped glyph, Hero layout overlap, or actionable P0/P1/P2 density, glow, gather, drift, or repel mismatch.
+
+### Browser and mobile interaction results
+
+- Desktop: HTTP 200; Canvas count 1; `scrollWidth === clientWidth === 1440`; no horizontal overflow; zero console errors; zero page errors.
+- Mobile: HTTP 200; Canvas count 1; `scrollWidth === clientWidth === 390`; no horizontal overflow; zero console errors; zero page errors.
+- Mobile computed `touch-action` is `pan-y pinch-zoom` under a coarse pointer. A synthesized vertical touch drag beginning on the Canvas changed `scrollY` from 0 to 153 px, confirming that the Hero does not block page scrolling.
+- Pinch zoom was not synthesized; the computed `touch-action` token is the scoped verification for pinch-zoom allowance.
+
+### Findings and gate
+
+- No production-code fix or visual-only CSS adjustment was required, so there are no before/after correction measurements or new regression assertions for this pass.
+- [P3] Evidence limitation: the accepted desktop source clean capture visibly records a less-settled gather moment than its mobile counterpart; the local formed capture intentionally follows the brief's 2400 ms minimum wait and is fully settled. This does not indicate a local defect.
+- Automated verification: 21/21 Vitest tests passed across 3 files; the Vite/Sites production build completed; 4/4 Sites packaging tests passed.
+- No P0/P1/P2 findings remain.
+
+final result: passed
