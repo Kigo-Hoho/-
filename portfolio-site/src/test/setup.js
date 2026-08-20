@@ -22,3 +22,27 @@ Object.defineProperty(window, "matchMedia", {
     removeEventListener() {},
   }),
 });
+
+if (!window.requestAnimationFrame) {
+  let nextAnimationFrame = 0;
+  window.requestAnimationFrame = () => ++nextAnimationFrame;
+}
+
+if (!window.cancelAnimationFrame) {
+  window.cancelAnimationFrame = () => {};
+}
+
+if (!document.fonts?.load || !document.fonts.ready) {
+  Object.defineProperty(document, "fonts", {
+    configurable: true,
+    value: {
+      load: () => Promise.resolve([]),
+      ready: Promise.resolve(),
+    },
+  });
+}
+
+Object.defineProperty(HTMLCanvasElement.prototype, "getContext", {
+  configurable: true,
+  value: () => null,
+});
