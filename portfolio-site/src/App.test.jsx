@@ -1,9 +1,23 @@
 import { render, screen, waitFor, within } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { App } from "./App.jsx";
 import { portfolioContent } from "./content.js";
 
+const makeCanvasContext = () => ({
+  setTransform: vi.fn(),
+  clearRect: vi.fn(),
+  fillRect: vi.fn(),
+  fillText: vi.fn(),
+  getImageData: vi.fn(() => ({ data: new Uint8ClampedArray(800 * 360 * 4) })),
+  measureText: vi.fn((value) => ({ width: value.length * 80 })),
+  beginPath: vi.fn(),
+  arc: vi.fn(),
+  fill: vi.fn(),
+});
+
 describe("portfolio page", () => {
+  afterEach(() => vi.restoreAllMocks());
+
   it("exposes the full single-page information architecture", () => {
     render(<App />);
 
@@ -75,6 +89,69 @@ describe("portfolio page", () => {
     expect(screen.getByText(portfolioContent.contact.details.status)).toBeInTheDocument();
   });
 
+  it("keeps one accessible headline while rendering one decorative particle stage", () => {
+    const { container } = render(<App />);
+    const heading = screen.getByRole("heading", {
+      level: 1,
+      name: portfolioContent.hero.titleLines.join(""),
+    });
+    const stage = container.querySelector(".hero__particle-stage");
+
+    expect(heading).toHaveTextContent(portfolioContent.hero.titleLines.join(""));
+    expect(stage).toHaveAttribute("aria-hidden", "true");
+    expect(stage.querySelectorAll("canvas")).toHaveLength(1);
+    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
+  });
+
+  it("uses the approved mount-triggered Particle Text configuration", () => {
+    const { container } = render(<App />);
+    const particleText = container.querySelector(".hero__particle-stage .particle-text");
+
+    expect(particleText).toHaveAttribute(
+      "aria-label",
+      portfolioContent.hero.titleLines.join(""),
+    );
+    expect(container.querySelector(".hero__particle-stage")).toHaveAttribute(
+      "data-trigger",
+      "mount",
+    );
+  });
+
+  it("reveals the particle stage after a usable Canvas sample", async () => {
+    const context = makeCanvasContext();
+    const rect = {
+      width: 800,
+      height: 360,
+      top: 0,
+      left: 0,
+      right: 800,
+      bottom: 360,
+      x: 0,
+      y: 0,
+      toJSON() {},
+    };
+    vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(context);
+    vi.spyOn(HTMLElement.prototype, "getBoundingClientRect").mockReturnValue(rect);
+
+    const { container } = render(<App />);
+
+    await waitFor(() => {
+      expect(container.querySelector(".hero__headline")).toHaveClass(
+        "hero__headline--particle-ready",
+      );
+    });
+  });
+
+  it("keeps the visible headline when Canvas 2D is unavailable", () => {
+    vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(null);
+
+    const { container } = render(<App />);
+
+    expect(container.querySelector(".hero__headline")).not.toHaveClass(
+      "hero__headline--particle-ready",
+    );
+  });
+
   it("does not overlay a second label on the supplied portrait", () => {
     const { container } = render(<App />);
 
@@ -94,15 +171,26 @@ describe("portfolio page", () => {
     });
   });
 
-  it("renders the requested project and capability collections", () => {
+  it("renders the projects as a non-navigating interactive gallery", () => {
     render(<App />);
 
-    const projectLinks = screen.getAllByRole("link", { name: /查看项目/ });
-    expect(projectLinks).toHaveLength(3);
-    projectLinks.forEach((link) => {
-      expect(link).toHaveAttribute("target", "_blank");
-      expect(link.getAttribute("href")).toMatch(/^\/assets\/project-.+\.png$/);
+    const gallery = screen.getByRole("list", { name: "精选项目交互画廊" });
+    const panels = within(gallery).getAllByRole("listitem");
+    expect(panels).toHaveLength(portfolioContent.projects.length);
+    expect(panels[1]).toHaveAttribute("aria-current", "true");
+    expect(within(gallery).queryByRole("link")).not.toBeInTheDocument();
+
+    portfolioContent.projects.forEach(project => {
+      expect(within(gallery).getByText(project.index)).toBeInTheDocument();
+      expect(within(gallery).getByText(project.title)).toBeInTheDocument();
+      expect(within(gallery).getByText(project.chineseTitle)).toBeInTheDocument();
+      expect(within(gallery).getByText(project.category)).toBeInTheDocument();
+      expect(within(gallery).getByAltText(project.alt)).toHaveAttribute(
+        "src",
+        project.displayImage,
+      );
     });
+
     expect(screen.getAllByRole("article", { name: /能力/ })).toHaveLength(4);
   });
 

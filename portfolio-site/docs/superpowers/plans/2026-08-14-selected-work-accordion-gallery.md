@@ -510,8 +510,8 @@ Run:
 
 ```powershell
 npm test -- --run
-npm run test:sites
 npm run build
+npm run test:sites
 ```
 
 Expected: all Vitest tests, all 4 Sites tests, and the Vite build pass.

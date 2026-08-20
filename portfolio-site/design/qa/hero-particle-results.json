@@ -1,0 +1,56 @@
+{
+  "desktop": {
+    "viewport": "1440x1000",
+    "httpStatus": 200,
+    "headline": "塑造视觉，也塑造感知。",
+    "headlineLines": [
+      "塑造视觉，",
+      "也塑造感知。"
+    ],
+    "canvasCount": 1,
+    "horizontalOverflow": false,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "touchAction": "none",
+    "coarsePointer": false,
+    "visibleHeadlineCount": 1,
+    "scrollBefore": null,
+    "scrollAfter": null,
+    "dragScrollChanged": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "formedScreenshot": "design/qa/hero-particle-local-desktop-formed.png",
+    "repelScreenshot": "design/qa/hero-particle-local-desktop-repel.png",
+    "pointerTarget": {
+      "x": 470,
+      "y": 675
+    }
+  },
+  "mobile": {
+    "viewport": "390x844",
+    "httpStatus": 200,
+    "headline": "塑造视觉，也塑造感知。",
+    "headlineLines": [
+      "塑造视觉，",
+      "也塑造感知。"
+    ],
+    "canvasCount": 1,
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "touchAction": "pan-y pinch-zoom",
+    "coarsePointer": true,
+    "visibleHeadlineCount": 1,
+    "scrollBefore": 0,
+    "scrollAfter": 153,
+    "dragScrollChanged": true,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "formedScreenshot": "design/qa/hero-particle-local-mobile-formed.png",
+    "repelScreenshot": "design/qa/hero-particle-local-mobile-repel.png",
+    "pointerTarget": {
+      "x": 195,
+      "y": 509
+    }
+  }
+}

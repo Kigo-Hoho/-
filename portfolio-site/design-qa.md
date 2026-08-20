@@ -81,6 +81,103 @@ Focused inspection used the full-resolution screenshots and individual raster as
 - Visual source/derivative comparison: `design/qa/about-portrait-reference-comparison.png`. Subject placement, tonal range, embedded image typography, and aspect ratio remain faithful; no visible crop mismatch.
 - Verification: 7/7 component tests passed, the production build passed, and the live WebP returned HTTP 200 with `image/webp` content type.
 
+## Prior Final Result
+
+prior final result: passed
+
+## SELECTED WORK Accordion Gallery
+
+- QA date: 2026-08-14
+- Reference URL: `https://www.reactbits.dev/components/accordion-gallery`
+- Local target: `http://127.0.0.1:5174/#work`
+- Capture tool: Playwright Chromium 151, explicitly approved by the user; device scale factor 1.
+- CSS viewports: desktop 1440 x 1000; mobile 390 x 844.
+- Source captures: `design/qa/selected-work-accordion-reference-desktop.png` (762 x 460 px) and `design/qa/selected-work-accordion-reference-mobile.png` (308 x 460 px).
+- Implementation captures: `design/qa/selected-work-accordion-desktop.png` (1360 x 641 px) and `design/qa/selected-work-accordion-mobile.png` (354 x 641 px).
+- Density normalization: all captures are 1x CSS-pixel screenshots. The combined comparisons scale each component independently into equal-width columns without cropping because the portfolio intentionally has three panels and a wider editorial slot while the reference demo has five panels in a documentation container.
+- State: initial middle panel selected, dark theme, production project copy and imagery retained.
+
+### Full-view comparison evidence
+
+- `design/qa/selected-work-accordion-comparison-desktop.png` places the accepted React Bits component capture and the local component capture in one 1800 x 1200 comparison input.
+- `design/qa/selected-work-accordion-comparison-mobile.png` places the accepted 390 px reference and local component captures in one 900 x 1200 comparison input.
+- The local three-panel composition intentionally preserves the portfolio's square corners, acid-lime accent, editorial typography, project imagery, and denser project metadata. The reference's five panels, 16 px radii, white accent, and short labels are demo content/tokens rather than required portfolio content.
+
+### Focused interaction evidence
+
+- `design/qa/selected-work-accordion-desktop-hover-1.png`, `-hover-2.png`, and `-hover-3.png` record the three local hover states. Matching reference states are recorded in the corresponding `selected-work-accordion-reference-desktop-hover-*.png` files.
+- `design/qa/selected-work-accordion-desktop-keyboard.png` records the third panel selected and visibly focused after Tab plus two ArrowRight presses.
+- `design/qa/selected-work-accordion-mobile-selected-1.png`, `-2.png`, and `-3.png` record vertical selection of every mobile panel.
+- Machine-readable pre-fix and post-fix browser measurements are stored in `design/qa/selected-work-accordion-results-pre-fix.json` and `design/qa/selected-work-accordion-results-post-fix.json`.
+
+### Required fidelity surfaces
+
+- **Fonts and typography:** The reference behavior is retained while the local labels use the established Barlow Condensed/Inter/system-CJK hierarchy. Active English, Chinese, and category lines remain readable without clipping at desktop and 390 px.
+- **Spacing and layout rhythm:** Both implementations use an approximately 52% active share. Local desktop starts at 692.66 px active versus 333.17 px collapsed; mobile starts at 318.25 px active versus 146.88 px collapsed. The local 14 px gap and square corners intentionally follow the portfolio system.
+- **Colors and visual tokens:** Collapsed panels measure `grayscale(1)` and dim `0.35`; the active panel measures `grayscale(0)` and dim `0`. The local `#c7ff00` bar and near-black overlay intentionally replace the reference's white/purple tokens.
+- **Image quality and asset fidelity:** The AETHER, VOID, and NOVA raster assets remain sharp, correctly cropped, and project-bound at both viewports. No placeholder, CSS art, emoji, or handcrafted SVG substitute is present.
+- **Copy and content:** All existing project names, Chinese titles, indexes, and categories are retained. The active label reveal uses the reference's configured `power3.out` ease, 0.6 second duration, and 0.06 second stagger.
+- **Interaction and accessibility:** The middle project starts active. Sequential hover activates all three panels; collapsed panels use opposite 8 degree tilt and non-zero image drift while the active panel is flat. Tab reaches the gallery; ArrowRight advances focus and selection AETHER -> VOID -> NOVA. Clicking the active panel keeps the URL at `#work` and leaves the tab count at one. Focus is visible.
+- **Responsiveness:** At 390 x 844, the gallery stacks vertically and each selected panel expands to 318.25 px while the others contract to 146.88 px. Text client and scroll dimensions match, and horizontal overflow is zero at desktop and mobile.
+- **Console:** The local desktop and mobile runs emitted zero console errors and zero page errors. The external React Bits page emitted one unrelated 403 resource error; the component imagery and required states still loaded and captured successfully.
+
+### Comparison history
+
+#### Iteration 1 — blocked
+
+- [P2] The mobile gallery used auto height with 160 px minimum-height panels, so `flex-grow` changed but every selected state still measured 160/160/160; selection did not expand vertically.
+- [P2] Arrow keys changed selection but did not move focus. Repeated ArrowRight events stayed bound to the first panel and could not select every project.
+- Pre-fix evidence: `design/qa/selected-work-accordion-results-pre-fix.json` and the initial mobile capture.
+
+#### Fixes applied
+
+- Gave the mobile gallery a responsive fixed-height range and reduced the panel minimum so flex growth produces a real 318.25/146.88/146.88 vertical expansion at 390 x 844.
+- Moved DOM focus to the newly selected panel after ArrowLeft/Right/Up/Down and added regression coverage for sequential keyboard selection.
+
+#### Iteration 2 — passed
+
+- Post-fix evidence: `design/qa/selected-work-accordion-results-post-fix.json` plus the final desktop, mobile, hover, keyboard, and combined comparison captures listed above.
+- No actionable P0/P1/P2 findings remain. No component-specific P3 polish is required.
+- Final automated verification: 11/11 Vitest tests passed across 2 files; the Vite/Sites production build completed; 4/4 Sites packaging tests passed.
+- Local Vite server remains live on port 5174 and the local target returns HTTP 200.
+
 ## Final Result
+
+final result: passed
+
+## Hero Particle Text
+
+- QA date: 2026-08-20
+- Local target: `http://127.0.0.1:5174/`
+- Capture tool: Playwright 1.62 Chromium, headless, device scale factor 1; source browsing was not needed because accepted source evidence already existed locally.
+- Viewports: desktop 1440 x 1000; mobile 390 x 844.
+- Source formed-state evidence: `design/qa/particle-text-reference-desktop-clean.png` and `design/qa/particle-text-reference-mobile-clean.png`.
+- Source pointer-state evidence: `design/qa/particle-text-reference-desktop-hover.png` and `design/qa/particle-text-reference-mobile-hover.png`.
+- Local formed-state evidence: `design/qa/hero-particle-local-desktop-formed.png` and `design/qa/hero-particle-local-mobile-formed.png`.
+- Local pointer-state evidence: `design/qa/hero-particle-local-desktop-repel.png` and `design/qa/hero-particle-local-mobile-repel.png`.
+- Same-viewport combined evidence: `design/qa/hero-particle-comparison-desktop.png` and `design/qa/hero-particle-comparison-mobile.png`; each places source clean beside local formed and source hover beside local repel at native 1x dimensions without cropping or independent scaling.
+- Machine-readable browser evidence: `design/qa/hero-particle-results.json`.
+
+### Formed and repel review
+
+- Desktop and mobile local captures waited for `document.fonts.ready`, the particle-ready state, and 2700 ms after navigation before recording the formed state. The local settled particles retain the source's dotted density, white-to-violet glow, readable gather, and subtle idle variation.
+- The pointer then moved through the horizontal center of the first headline line over 12 steps; after 700 ms, both viewport captures show a rounded empty cavity with displaced particles around its edge, matching the source interaction behavior.
+- The exact two-line DOM order is `塑造视觉，` then `也塑造感知。`; the combined rendered headline is `塑造视觉，也塑造感知。`. All Chinese glyphs remain legible and inside the particle stage.
+- There is one decorative Canvas and one visible headline at each viewport. The semantic H1 remains available while its duplicate visual rendering is clipped only after Canvas readiness.
+- Visual inspection found no duplicate visible title, clipped glyph, Hero layout overlap, or actionable P0/P1/P2 density, glow, gather, drift, or repel mismatch.
+
+### Browser and mobile interaction results
+
+- Desktop: HTTP 200; Canvas count 1; `scrollWidth === clientWidth === 1440`; no horizontal overflow; zero console errors; zero page errors.
+- Mobile: HTTP 200; Canvas count 1; `scrollWidth === clientWidth === 390`; no horizontal overflow; zero console errors; zero page errors.
+- Mobile computed `touch-action` is `pan-y pinch-zoom` under a coarse pointer. A synthesized vertical touch drag beginning on the Canvas changed `scrollY` from 0 to 153 px, confirming that the Hero does not block page scrolling.
+- Pinch zoom was not synthesized; the computed `touch-action` token is the scoped verification for pinch-zoom allowance.
+
+### Findings and gate
+
+- No production-code fix or visual-only CSS adjustment was required, so there are no before/after correction measurements or new regression assertions for this pass.
+- [P3] Evidence limitation: the accepted desktop source clean capture visibly records a less-settled gather moment than its mobile counterpart; the local formed capture intentionally follows the brief's 2400 ms minimum wait and is fully settled. This does not indicate a local defect.
+- Automated verification: 21/21 Vitest tests passed across 3 files; the Vite/Sites production build completed; 4/4 Sites packaging tests passed.
+- No P0/P1/P2 findings remain.
 
 final result: passed
